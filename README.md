@@ -146,7 +146,7 @@ open_to: AI Engineer | ML Engineer | Data Scientist | MLOps roles
 
 `Python` `XGBoost` `SHAP` `Streamlit` `FastAPI` `MLOps`
 
-[![Repo](https://img.shields.io/badge/View_Repo-00D9FF?style=for-the-badge&logo=github&logoColor=0a0a0f)](https://github.com/shubhamrangdal2001-hash/instacart-predictive-cart-intelligence)
+[![Repo](https://img.shields.io/badge/View_Repo-00D9FF?style=for-the-badge&logo=github&logoColor=0a0a0f)](https://github.com/shubhamrangdal2001-hash/ML-Project-Instacart-Prediction)
 
 **Highlights**
 - Feature engineering on large-scale retail transaction data
@@ -162,7 +162,7 @@ open_to: AI Engineer | ML Engineer | Data Scientist | MLOps roles
 
 `Python` `Optimization` `Time Series` `Power BI` `Analytics`
 
-[![Repo](https://img.shields.io/badge/View_Repo-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shubhamrangdal2001-hash/ai-supply-chain-optimization)
+[![Repo](https://img.shields.io/badge/View_Repo-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shubhamrangdal2001-hash/Task2-ReverseEngineertheAI)
 
 **Highlights**
 - Demand forecasting & safety stock modeling
@@ -179,7 +179,7 @@ open_to: AI Engineer | ML Engineer | Data Scientist | MLOps roles
 
 `Azure` `Docker` `MLflow` `GitHub Actions` `FastAPI`
 
-[![Repo](https://img.shields.io/badge/View_Repo-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://github.com/shubhamrangdal2001-hash/mlops-azure-deployment)
+[![Repo](https://img.shields.io/badge/View_Repo-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://github.com/shubhamrangdal2001-hash/Project-azure-ai-resume-search)
 
 **Highlights**
 - Automated training & deployment pipelines
@@ -194,7 +194,7 @@ open_to: AI Engineer | ML Engineer | Data Scientist | MLOps roles
 
 `RAG` `LangChain` `Vector DB` `Agentic AI` `Streamlit`
 
-[![Repo](https://img.shields.io/badge/View_Repo-00D9FF?style=for-the-badge&logo=openai&logoColor=0a0a0f)](https://github.com/shubhamrangdal2001-hash/genai-agentic-ai-projects)
+[![Repo](https://img.shields.io/badge/View_Repo-00D9FF?style=for-the-badge&logo=openai&logoColor=0a0a0f)](https://github.com/shubhamrangdal2001-hash/Agentic-RAG-Pipeline-with-LangGraph)
 
 **Highlights**
 - Document Q&A with retrieval-augmented generation
@@ -236,11 +236,11 @@ Pin these **6** repos on your profile for maximum recruiter impact:
 
 | Priority | Repository | Why Pin |
 |----------|------------|---------|
-| ⭐ 1 | `instacart-predictive-cart-intelligence` | Strong ML + product story |
-| ⭐ 2 | `ai-supply-chain-optimization` | Domain + AI differentiation |
-| ⭐ 3 | `mlops-azure-deployment` | Proves production readiness |
-| ⭐ 4 | `genai-agentic-ai-projects` | GenAI / Agentic AI signal |
-| ⭐ 5 | `shubhamrangdal2001-hash` | Profile README itself |
+| ⭐ 1 | `ML-Project-Instacart-Prediction` | Strong ML + product story |
+| ⭐ 2 | `Agentic-RAG-Pipeline-with-LangGraph` | GenAI / Agentic AI signal |
+| ⭐ 3 | `Project-azure-ai-resume-search` | Azure AI + MLOps |
+| ⭐ 4 | `Task2-ReverseEngineertheAI` | Architecture & GenAI |
+| ⭐ 5 | `shubhamrangdal2001-hash` | Profile README (after rename) |
 | ⭐ 6 | Best notebook / Kaggle-style project | Shows fundamentals |
 
 ---
